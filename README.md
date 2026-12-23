@@ -1,4 +1,4 @@
-# LSPC-Data-Sharing
+# LSMD-Data-Sharing
 1. Comparative experiments
 This folder contains the benchmark tests and computation overhead comparisons across different schemes. It includes the C++ benchmark codes for fundamental cryptographic primitives (e.g., SHA-256, ECC, Pairing) and the Python plotting scripts to evaluate the generation and verification overhead of our proposed LSPC scheme against baseline schemes (e.g., HDMA, ALI, CLSS).
 
